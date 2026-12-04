@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+airflow-venv/
+
+# Airflow
+airflow.cfg
+airflow.db
+airflow-home/
+logs/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Data files
+*.csv
+*.parquet
+
+# Databricks
+.databricks/
